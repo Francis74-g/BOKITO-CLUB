@@ -1,0 +1,436 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Smooth scroll behavior */
+.html {
+    scroll-behavior: smooth;
+}  
+/* Navbar styles */
+.navbar {
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lightsalmon;
+    padding: 10px 20px;
+}
+ 
+.logo {
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.fas.fa-bars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    cursor: pointer;
+   
+}
+.menu-toggle {
+    font-size: 24px;
+    cursor: pointer;    
+    background-color: transparent;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 5px;
+    width: 40px;
+    height: 40px;
+    display: none; /* hidden on desktop */
+ 
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;  
+}
+.menu ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    margin-left: 10px;
+}
+.menu ul li a:hover {
+    text-decoration: none;
+    
+    padding:5px;
+    color: lightblue;
+    
+}
+
+/* Content styles */
+.content {
+    padding: 20px;
+    text-align: center;
+}
+/* Responsive styles */
+@media (max-width: 1200px) {
+    .menu {
+        display: none; /* Hidden initially */
+        flex-direction: column;       
+        position: absolute;
+        align-items: center;
+        top: 50px;
+        right: 0px;
+        width: 70px;
+        padding: 10px 0px;
+      
+        
+    }
+    .menu.active {
+        display: flex; /* Show menu when active */
+    }
+    .menu ul {
+        flex-direction: column;
+        gap: 25px;
+        padding: 5px;
+        
+    }
+    .menu ul li a {
+        font-size: 16px;
+        margin-left: 0px;
+        background-color: black;
+        width: 70px;
+        padding: 10px;
+        color : white;
+           
+    }
+    .menu-toggle {
+        display: block; /* Show hamburger icon on mobile */
+    }
+}
+.banner{
+    background-image:url(Images/restaurant-hall-with-round-square-tables-some-chairs-plants.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+    text-align: center;
+    padding: 0 20px;
+}
+.content{
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 1.2em;
+    line-height: 1.6em;
+    color: black; 
+}
+.content:hover{
+    
+    background-color:lightsalmon;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background: lightsalmon;
+    color: black;
+    font-size: 1.1em;
+    text-decoration: none;
+    border-radius: 5px; 
+    margin-top: 20px;
+    transition: 0.3s;
+    margin-bottom: 40px;
+}
+.btn:hover{
+    background: #ff7f66;
+    color: blue;
+}
+.About{
+    background: #ebafaf;
+    padding: 20px 20px;
+    margin-bottom: 0px;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}  
+.col50{
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+.col50 img{
+    width: 100%;
+    border-radius: none;
+}
+.titleText{
+    text-align: center;
+    font-size: 2em;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+
+}
+h2{
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.Events{
+    background: rgb(219, 125, 125);
+    padding: 20px 20px; 
+}
+h3{
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.event-grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    gap: 20px;
+    max-width:100%;     
+}
+.event-card{
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+} 
+.event-card:hover{
+    transform: translateY(-10px);
+}
+.event-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+.event-card:hover img{
+    transform: scale(1.1);
+}
+.event-card h3{
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.event-card p{
+    font-size: 1em;
+    color: #555;
+    line-height: 1.5em;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+   
+}
+th, td{
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th{
+    background: lightsalmon;
+    color: black;
+}
+td{
+    background: #d28b8b;
+    color: black;
+}
+.Booking{
+    background: #f5f5f5;
+    padding: 10px 20px; 
+    margin-bottom: 20px;
+}
+.booking-info{
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+form {
+  max-width: 500px;
+}
+
+form input, form select, form textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  margin-top:10px
+}
+form button {
+  background: lightsalmon;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1em;
+}
+.Gallery-content{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    gap:30px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+
+}
+.Gallery{
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+p{
+    color: black;
+    font-size: 1.2em;
+    font-weight: 500;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+
+}
+.Gallery-box{
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+.Gallery-box:hover{
+    transform: translateY(-10px);
+}
+.Gallery-box .imgbx {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+.Gallery-box .imgbx img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+   
+}
+.Gallery-box:hover .imgbx img{
+    transform: scale(1.1);
+}
+.Gallery-box .title h3{
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.Gallery-box .title p{
+    font-size: 1em;
+    color: #555;
+    line-height: 1.5em;
+    padding: 0 10px;
+
+}
+
+.contact{
+    background: #f5f5f5;
+}
+.contact-form{
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+   
+}
+.contact-form input, .contact-form textarea{
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+    margin: 5px;
+    
+} 
+.contact-form button{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #ff523b;
+    color: #fff;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-form button:hover{
+    background: #e14e36;
+}
+.contact us {
+  background: url("https://i.postimg.cc/4NmrNq7y/bg3.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 20px 20px; 
+}
+
+.footer-content{
+    background: #262626;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 0;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.footer-content p{
+    margin: 0;
+    padding: 0;
+    font-size: 1em;
+    color: white;
+
+}
+.socials{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    color :white;
+}
+.socials li a{
+    color: white;
+    font-size: 1.5em;
+    transition: 0.3s;
+}
+.socials li a:hover{
+    color: lightsalmon;
+}
+@media (max-width: 768px) {
+    .row{
+        flex-direction: column;
+    }
+    .col50{
+        flex: 1 1 100%;
+    }
+    .event-grid{
+        flex-direction: column;
+    }
+}
+ 
+/* End of styles.css */

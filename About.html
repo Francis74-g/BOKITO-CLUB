@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOKITO CLUB</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+    <section claas="Navigation bar">
+        <div class="navbar">            
+            <a href="#" class="logo">BOKITO CLUB</a>
+        
+            <!--Hamburger Icon-->
+        
+            <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i> 
+            
+            <!--Navigation menu-->
+            <div id="menu" class="menu">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Booking.html">Booking</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="About">
+        <div class="row">
+            <div class="col50">
+                <h2 class="titleText">About us</h2>
+                <p>BOKITO CLUB is a premier event center offering an 
+                    unforgettable experience for all your celebrations.
+                </p>
+                <br/>
+                <p>Our mission is to provide an unforgettable experience for all your celebrations. 
+                    Whether you're planning a wedding, corporate event, or social gathering, 
+                    birthday party,mariage,baptism, our versatile spaces and exceptional services cater to your unique needs. 
+                    From elegant ballrooms to intimate meeting rooms,
+                    our dedicated team is here to ensure every detail is taken care of.
+                </p> 
+            </div>
+            <div class="col50">
+                <div class="imgbx">
+                <img src="Images/table setting view (4).jpeg" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Designed and developed by Francis Ebumbu copy write 2025</p>
+         </div>
+    </footer>
+</body>
+</html>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

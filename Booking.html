@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOKITO CLUB</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+    <section claas="Navigation bar">
+        <div class="navbar">            
+            <a href="#" class="logo">BOKITO CLUB</a>
+        
+            <!--Hamburger Icon-->
+        
+            <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i> 
+            
+            <!--Navigation menu-->
+            <div id="menu" class="menu">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Booking.html">Booking</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+     
+    <section class="Booking">
+        <div class="row">
+            <div class="col50">
+                
+                <h2>Book Your Event</h2>
+                <div class="booking-info">
+                <p>Ready to host your event at BOKITO CLUB? Fill out the form below to get started. 
+                Our team will reach out to you to discuss your requirements and help you plan an unforgettable event.
+                </p>
+                </div>
+            
+             
+                <form onsubmit="confirmBooking(event)">
+                    <label>Full Name</label>
+                    <input type="text" required>
+
+                    <label>Email</label>
+                    <input type="email" required>
+
+                    <label>Event Type</label>
+
+                        <select>
+                            <option>Wedding</option>
+                            <option>Conference</option>
+                            <option>Concert</option>
+                            <option>Community Event</option>
+                            <option>Birthday Party</option>
+                            <ption>Corporate Event</option>
+                            <option>Exhibition</option>
+                            <option>Festival</option>
+                            <option>Meeting</option>
+                            <option>Social gatherin</option>
+                            <option>Other</option>
+                        </select>
+
+                        <label>Event Date</label>
+                        <input type="date" required>
+
+                        <label>Message</label>
+                        <textarea>   </textarea>
+
+                        <button type="submit">Submit Booking</button>
+                    </form>
+                    </div>
+                <div class="col50"> 
+                    <div class="imgbx">
+                        <img src="Images/event-managers-showing-something-laptop-couple.jpg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section class="contact us">
+        <div class="row">
+            <div class="col50">
+            <h2>Contact Us</h2>
+
+            <p>Email: ebumbufrancis01@gmail.com</p>
+            <p>Phone: (585) 524-6217</p>
+            <p>Location: 467 Alexander Street,Rochester, New York</p>
+        </div>
+        <div class="col50">
+            <h2>Find Us Here</h2>
+            <iframe 
+                src="https://maps.google.com/maps?q=467%20Alexander%20Street,%20Rochester,%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="300" style="border:0;">
+            </iframe>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Designed and developed by Francis Ebumbu copy write 2025</p>
+         </div>
+    </footer>
+</body>
+</html>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
